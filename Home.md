@@ -106,6 +106,7 @@ private void EncryptFile(string inputFile, string outputFile, string password)
     File.WriteAllBytes(outputFile, encryptedBytes);
 }
 
+```
 ##❗ Возможные проблемы и решения
 
 ### Частые ошибки и их решение
