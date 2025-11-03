@@ -93,19 +93,6 @@
 - **Дополнение данных:** Используется PKCS7 padding
 - **Обработка файлов:** Побайтовое чтение и запись
 
-```csharp
-// Пример кода: Шифрование файла
-private void EncryptFile(string inputFile, string outputFile, string password)
-{
-    byte[] key = Encoding.UTF8.GetBytes(password);
-    if (key.Length < 32)
-        Array.Resize(ref key, 32);
-    
-    byte[] inputBytes = File.ReadAllBytes(inputFile);
-    byte[] encryptedBytes = Encrypt(inputBytes, key);
-    File.WriteAllBytes(outputFile, encryptedBytes);
-}```
-
 ##❗ Возможные проблемы и решения
 
 ### Частые ошибки и их решение
