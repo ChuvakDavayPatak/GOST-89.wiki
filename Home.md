@@ -104,9 +104,8 @@ private void EncryptFile(string inputFile, string outputFile, string password)
     byte[] inputBytes = File.ReadAllBytes(inputFile);
     byte[] encryptedBytes = Encrypt(inputBytes, key);
     File.WriteAllBytes(outputFile, encryptedBytes);
-}
+}```
 
-```
 ##❗ Возможные проблемы и решения
 
 ### Частые ошибки и их решение
